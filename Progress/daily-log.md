@@ -1,13 +1,13 @@
 # 📚 Core Subjects Daily Progress
 
-## November 29, 2026
+## November 30, 2026
 
 ✅ Completed:
 - Computer Networks: Read 57 pages
 - OOPS: Read 35 pages
 - COA: watched 66 videos
 - DBMS: Read 46 pages
-- OS: Read 9 pages
+- OS: Read 14 pages
 
 📖 Pages Progress:
 
@@ -24,9 +24,9 @@ DBMS:
 46 / 46
 
 OS:
-9 / 58
+14 / 58
 
 
 🔥 Current Streak:
-84  Day
+85  Day
  
