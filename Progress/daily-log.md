@@ -7,7 +7,7 @@
 - OOPS: Read 35 pages
 - COA: watched 66 videos
 - DBMS: Read 46 pages
-- OS: Read 36 pages
+- OS: Read 46 pages
 
 📖 Pages Progress: 
 
@@ -24,7 +24,7 @@ DBMS:
 46 / 46
 
 OS:
-36 / 58
+46 / 58
 
 
 🔥 Current Streak:
